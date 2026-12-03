@@ -43,3 +43,11 @@ The application performs complex asynchronous operations:
 - **`fetchWithTimeout`:** Ensures API requests don't hang by implementing a custom abort controller.
 - **Distance Calculation:** Uses the Haversine formula to calculate the great-circle distance between coordinates.
 - **ETA Merging:** Combines route data with stop information and live arrival times for a comprehensive commute overview.
+
+---
+
+Lai Man To, AI engineer, Hong Kong. HKUST Computer Engineering and AI, graduating spring 2027.
+
+- Portfolio: https://tototofu.com
+- Portfolio: https://lai.codes
+- Projects hub: https://tototofu123.github.io/
